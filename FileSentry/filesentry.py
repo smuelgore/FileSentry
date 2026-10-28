@@ -1,6 +1,7 @@
 """FileSentry: inspect files without modifying them."""
 
 import argparse
+import math
 from pathlib import Path
 
 
@@ -73,8 +74,8 @@ def main() -> int:
     )
     args = parser.parse_args()
 
-    if args.min_size_mb <= 0:
-        parser.error("--min-size-mb must be greater than zero")
+    if not math.isfinite(args.min_size_mb) or args.min_size_mb <= 0:
+        parser.error("--min-size-mb must be a finite number greater than zero")
 
     return scan_directory(Path(args.directory), args.min_size_mb)
 
