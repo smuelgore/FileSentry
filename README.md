@@ -51,4 +51,4 @@ Bug reports, suggestions, documentation improvements, and tested code contributi
 
 ## License
 
-This project is distributed under the MIT License. See [LICENSE](FileSentry/LICENSE).
+This project is distributed under the MIT License. See [LICENSE](LICENSE).
